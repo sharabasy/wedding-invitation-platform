@@ -4,7 +4,7 @@ A modern full-stack wedding invitation platform built with Next.js, TypeScript, 
 
 The platform provides a beautiful invitation experience for guests along with a complete admin dashboard for managing invitation content, media, and guest interactions in real time.
 
-## ✨ [Live Demo](wedding-invitation-platform-full.vercel.app/)
+## ✨ [Live Demo](https://wedding-invitation-platform-full.vercel.app/)
 
 ## 📸 Features
 
