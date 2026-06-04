@@ -1,0 +1,344 @@
+@import url("https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:wght@600;700;800&display=swap");
+
+.custom-cursor {
+  cursor: default;
+}
+
+.custom-cursor button,
+.custom-cursor a {
+  cursor: pointer;
+}
+
+.quran-text {
+  font-family: "Aref Ruqaa", serif;
+  font-weight: 700;
+  color: var(--theme-primary, #173d98);
+  text-wrap: balance;
+  text-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9),
+    0 12px 28px color-mix(in srgb, var(--theme-primary, #173d98) 16%, transparent);
+}
+
+.arabic-name {
+  font-family: "Aref Ruqaa", serif;
+  font-weight: 700;
+  color: var(--theme-primary, #173d98);
+}
+
+.monogram-wrap {
+  filter: drop-shadow(
+    0 20px 34px color-mix(in srgb, var(--theme-primary, #173d98) 18%, transparent)
+  );
+}
+
+.svg-mono-letter {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 132px;
+  font-weight: 800;
+  dominant-baseline: alphabetic;
+}
+
+.svg-mono-a {
+  letter-spacing: -10px;
+}
+
+.svg-mono-r {
+  letter-spacing: 0;
+}
+
+.shine-button {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    var(--theme-primary, #173d98),
+    var(--theme-secondary, #8dadff),
+    var(--theme-primary, #173d98)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  box-shadow:
+    0 18px 35px color-mix(in srgb, var(--theme-primary, #173d98) 30%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -10px 20px rgba(0, 0, 0, 0.18);
+}
+
+.shine-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -90%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.72),
+    transparent
+  );
+  transform: skewX(-25deg);
+  animation: button-shine 2.8s infinite;
+}
+
+.shine-button::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  pointer-events: none;
+}
+
+.fancy-click:active {
+  box-shadow:
+    0 8px 18px color-mix(in srgb, var(--theme-primary, #173d98) 24%, transparent),
+    inset 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
+.map-button {
+  color: var(--theme-primary, #173d98);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.78),
+      color-mix(in srgb, var(--theme-secondary, #8dadff) 22%, white)
+    ),
+    rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(16px);
+}
+
+.countdown-card,
+.detail-card {
+  box-shadow: 0 20px 60px
+    color-mix(in srgb, var(--theme-primary, #173d98) 18%, transparent);
+}
+
+.countdown-card::before,
+.detail-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.62),
+    transparent 42%,
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 16%, transparent)
+  );
+  pointer-events: none;
+}
+
+.sound-toggle {
+  overflow: visible;
+  color: var(--theme-primary, #173d98);
+}
+
+.sound-toggle::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 999px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.8),
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 35%, transparent)
+  );
+  z-index: -1;
+  opacity: 0.8;
+}
+
+.sound-wave {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  border: 1px solid
+    color-mix(in srgb, var(--theme-primary, #173d98) 35%, transparent);
+  pointer-events: none;
+}
+
+.sound-wave-one {
+  inset: -4px;
+}
+
+.sound-wave-two {
+  inset: -7px;
+}
+
+.shine-overlay {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.shine-overlay::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -120%;
+  width: 40%;
+  height: 160%;
+  transform: rotate(18deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  animation: image-shine 7s infinite;
+}
+
+.floating-orb {
+  position: absolute;
+  width: clamp(120px, 22vw, 210px);
+  height: clamp(120px, 22vw, 210px);
+  border-radius: 999px;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 35%, transparent),
+    transparent 65%
+  );
+  filter: blur(5px);
+  animation: float 8s ease-in-out infinite;
+}
+
+.sparkle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: white;
+  box-shadow: 0 0 18px 7px
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 55%, transparent);
+  transform: rotate(45deg);
+  animation: sparkle 2.6s ease-in-out infinite;
+}
+
+.silk {
+  position: absolute;
+  width: 130%;
+  height: clamp(120px, 20vw, 190px);
+  left: -15%;
+  border-radius: 50%;
+  filter: blur(1px);
+  opacity: 0.55;
+}
+
+.silk-one {
+  bottom: -35px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 32%, transparent),
+    rgba(255, 255, 255, 0.72),
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 25%, transparent),
+    transparent
+  );
+  transform: rotate(-8deg);
+  animation: silk-move 9s ease-in-out infinite;
+}
+
+.silk-two {
+  bottom: 28px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.56),
+    color-mix(in srgb, var(--theme-secondary, #8dadff) 24%, transparent),
+    transparent
+  );
+  transform: rotate(7deg);
+  animation: silk-move-two 12s ease-in-out infinite;
+}
+
+.animation-delay-2 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4 {
+  animation-delay: 4s;
+}
+
+@keyframes button-shine {
+  0% {
+    left: -90%;
+  }
+
+  45%,
+  100% {
+    left: 130%;
+  }
+}
+
+@keyframes image-shine {
+  0% {
+    left: -120%;
+  }
+
+  30% {
+    left: 150%;
+  }
+
+  100% {
+    left: 150%;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+
+  50% {
+    transform: translateY(-26px) translateX(16px);
+  }
+}
+
+@keyframes sparkle {
+  0%,
+  100% {
+    opacity: 0.18;
+    transform: scale(0.7) rotate(45deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.35) rotate(45deg);
+  }
+}
+
+@keyframes silk-move {
+  0%,
+  100% {
+    transform: translateX(-28px) rotate(-8deg);
+  }
+
+  50% {
+    transform: translateX(28px) rotate(-5deg);
+  }
+}
+
+@keyframes silk-move-two {
+  0%,
+  100% {
+    transform: translateX(24px) rotate(7deg);
+  }
+
+  50% {
+    transform: translateX(-24px) rotate(4deg);
+  }
+}
+
+@media (max-width: 420px) {
+  .quran-text {
+    font-size: 25px;
+    line-height: 2.15;
+  }
+
+  .svg-mono-letter {
+    font-size: 132px;
+  }
+
+  .sparkle {
+    width: 6px;
+    height: 6px;
+  }
+}
