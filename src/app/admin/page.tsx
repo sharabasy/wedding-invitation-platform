@@ -495,6 +495,16 @@ export default function AdminPage() {
               )}
 
               <button
+                onClick={async () => {
+                  await fetch("/api/admin/reset", { method: "POST" });
+                  window.location.reload();
+                }}
+                className="cursor-pointer rounded-full bg-slate-700 px-4 py-3 text-white shadow transition hover:scale-105"
+              >
+                Reset demo
+              </button>
+
+              <button
                 onClick={logout}
                 className="cursor-pointer rounded-full bg-red-500 px-4 py-3 text-white shadow transition hover:scale-105"
               >
