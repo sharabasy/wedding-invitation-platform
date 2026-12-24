@@ -39,3 +39,11 @@ jobs:
             echo "Unexpected status — project may be paused. Restore it once from the Supabase dashboard."
             exit 1
           fi
+          - name: Reset demo data
+            run: |
+              COOKIE=$(curl -s -i -X POST "https://wedding-invitation-platform-full.vercel.app/api/admin/login" \
+                -H "Content-Type: application/json" \
+                -d '{"password":"demo12345"}' | grep -i "^set-cookie:" | cut -d' ' -f2 | tr -d '\r')
+              curl -s -X POST "https://wedding-invitation-platform-full.vercel.app/api/admin/reset" \
+                -H "Cookie: $COOKIE"
+              echo "Demo reset done"
