@@ -27,7 +27,7 @@ jobs:
           # Lightweight request that counts as database activity.
           # Uses the invitations table; adjust the table name if yours differs.
           STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
-            "$SUPABASE_URL/rest/v1/invitations?select=id&limit=1" \
+            "$SUPABASE_URL/rest/v1/" \
             -H "apikey: $SUPABASE_ANON_KEY" \
             -H "Authorization: Bearer $SUPABASE_ANON_KEY")
           echo "Supabase responded with HTTP $STATUS"
