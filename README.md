@@ -6,6 +6,15 @@ The platform provides a beautiful invitation experience for guests along with a 
 
 ## ✨ [Live Demo](https://wedding-invitation-platform-full.vercel.app/)
 
+## 🧪 Try the Admin Demo
+
+Open the [admin dashboard](https://wedding-invitation-platform-full.vercel.app/admin)
+and sign in with the demo password: `demo12345`
+
+Edit anything — names, date, venue, theme — and watch the
+[invitation page](https://wedding-invitation-platform-full.vercel.app)
+update in real time. Demo changes reset daily.
+
 ## 📸 Features
 
 ### Guest Experience

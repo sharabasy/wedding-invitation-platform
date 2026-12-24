@@ -140,6 +140,13 @@ export default function Home() {
         color: theme.primary,
       }}
     >
+      <a
+        href="/admin"
+        className="fixed bottom-4 right-4 z-50 rounded-full bg-slate-900/90 px-4 py-2 text-xs font-medium text-white shadow-lg backdrop-blur transition hover:scale-105"
+      >
+        Try the admin demo · password: demo12345
+      </a>
+
       <motion.div
         style={{ scaleX: scrollScaleX }}
         className="fixed left-0 top-0 z-[99999] h-1 w-full origin-left bg-[var(--theme-primary,#173d98)] shadow-[0_0_18px_var(--theme-secondary,#8dadff)]"
