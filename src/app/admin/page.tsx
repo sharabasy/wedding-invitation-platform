@@ -92,6 +92,7 @@ export default function AdminPage() {
     "settings" | "messages" | "analytics"
   >("settings");
   const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [role, setRole] = useState<string | null>(null);
   const [messages, setMessages] = useState<AdminMessage[]>([]);
   const [settingsData, setSettingsData] =
     useState<InvitationSettings>(emptySettings);
@@ -194,6 +195,7 @@ export default function AdminPage() {
       const data = await response.json();
 
       if (data.authenticated) {
+        setRole(data.role ?? null);
         await Promise.all([loadMessages(), loadSettings()]);
         setIsLoggedIn(true);
       }
@@ -485,6 +487,12 @@ export default function AdminPage() {
                 icon={<Eye size={18} />}
                 label="Analytics"
               />
+
+              {role === "demo" && (
+                <span className="rounded-full bg-amber-400 px-4 py-3 text-sm font-bold text-amber-950">
+                  Demo mode — changes reset daily
+                </span>
+              )}
 
               <button
                 onClick={logout}
